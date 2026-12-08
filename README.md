@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi , I'm Agrim Saxena</h1> 
                                      <p align="center">  I'm a Passionate  </p> 
-                                     <p align="center">  Python Developer ||  Problems Solved on DSA ||  DSA Lover  || Frontend Engineer</p>
+                                     <p align="center">  Python Developer ||  Problems Solved on DSA ||  DSA Lover  || Full Stack Engineer</p>
       
 <div align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px;">
   <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" />
