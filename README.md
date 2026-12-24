@@ -107,14 +107,4 @@ Advanced Data Structures & Algorithms, and Machine Learning
 
 <br/>
 
-
-## 📊 My Github Stats
-
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=theagrim0410&bg_color=0d1117&color=39d353&line=39d353&point=39d353&area=true&hide_border=true" />
-</p>
-
-
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=#FF671F&height=120&section=footer"/>
