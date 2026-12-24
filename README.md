@@ -116,17 +116,20 @@ fun_fact  : I love sketch painting and music
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theagrim0410/theagrim0410/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theagrim0410/theagrim0410/output/snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/theagrim0410/theagrim0410/output/snake.svg" alt="GitHub Contribution Snake"/>
-</picture>
+<img src="./divider.svg" width="100%" alt=""/>
+
+<table> \<tr> \<td align="center" style="border: 2px solid #00BFBF; border-radius: 15px; padding: 10px;">
+
+<img src="./snake.svg" width="100%" alt="Snake Animation"/>
+
+</td>
+</tr>
+</table>
+
+<img src="./divider.svg" width="100%" alt=""/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFBF,100:FF671F&height=110&section=footer" alt="Footer"/>
-
-<div align="center">
 
 ### ✨ Thanks for visiting my profile!
 
