@@ -1,5 +1,5 @@
 <div align="center">
-
+<img width="100%" src="./divider.svg" alt=""/>
 <img width="100%" src="./hero.svg" alt="Agrim Saxena - Python Developer and Full Stack Engineer"/>
 
 <br/>
@@ -87,4 +87,5 @@
 <img width="100%" src="./snake.svg" alt="Contribution snake"/>
 
 <img width="100%" src="./footer.svg" alt="Thanks for visiting"/>
+<img width="100%" src="./divider.svg" alt=""/>
 
