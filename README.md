@@ -6,17 +6,7 @@
                                      <p align="center">  I'm a Passionate  </p> 
                                      <p align="center">  Python Developer ||  Problems Solved on DSA ||  DSA Lover  || Full Stack Engineer</p>
       
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px;">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50"/>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50"/>
-   <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50"/>
-   <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="50"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="50"/>
-  <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="50"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="50"/>
-</div>
+
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
