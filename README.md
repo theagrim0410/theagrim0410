@@ -95,18 +95,8 @@ fun_fact  : I love sketch painting and music
 | **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" alt="C, C++, Java, Python, JavaScript"/> |
 | **Web Development** | <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,flask&theme=dark" alt="HTML, CSS, React, Node.js, Flask"/> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=dark" alt="MySQL, MongoDB, SQLite"/> |
+| **Data Analytics** | <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>  |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,canva&theme=dark" alt="Git, GitHub, VS Code, Canva"/> |
-
-</div>
-
-### 📊 Data Analytics
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 </div>
 
@@ -116,9 +106,7 @@ fun_fact  : I love sketch painting and music
 
 <div align="center">
 
-<img src="./divider.svg" width="100%" alt=""/>
-
-<table> \<tr> \<td align="center" style="border: 2px solid #00BFBF; border-radius: 15px; padding: 10px;">
+<table> <tr> <td align="center" style="border: 2px solid #00BFBF; border-radius: 15px; padding: 10px;">
 
 <img src="./snake.svg" width="100%" alt="Snake Animation"/>
 
@@ -126,10 +114,9 @@ fun_fact  : I love sketch painting and music
 </tr>
 </table>
 
-<img src="./divider.svg" width="100%" alt=""/>
-
 </div>
 
+<img width = "100%" src = "./divider.svg" alt =""/>
 
 ### ✨ Thanks for visiting my profile!
 
